@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santuário de Athena - Controle de Acesso</title>
+</head>
+<body>
+
+    <h1>Bem-vindo ao Santuário de Athena</h1>
+    <p>Responda ao aviso na tela para verificar sua permissão de entrada.</p>
+
+    <script>
+        // 1. Capturar Entrada
+        let nomeCavaleiro = prompt("Qual é o seu nome de Cavaleiro?");
+
+        // 2. Avaliação Ternária
+        let statusAcesso = nomeCavaleiro ? "Permitido" : "Negado";
+
+        // 3. Exibir Resultado
+        alert("Acesso " + statusAcesso);
+    </script>
+
+</body>
+</html>
